@@ -79,6 +79,7 @@ Color: cornblue      #357ec7                   ~         LightBlue
 Color: darkgrey      #545454                   ~         DarkGrey
 Color: grey          #b3b3b3                   ~         DarkGrey
 Color: lightgrey     #dfdfdf                   ~         LightGrey
+Color: cursorgrey    #f0f0f0                   ~         LightGrey
 Color: verylightgrey #f6f6f6                   ~         LightGrey
 Color: white         #ffffff                   ~         White
 Color: brightcyan    rgb(100, 255, 255)        ~         LightCyan
@@ -109,8 +110,8 @@ Variant: gui 256 8
 ColorColumn          fg                verylightgrey
 Conceal              grey              none
 Cursor               white             black
-CursorColumn         none              lightgrey
-CursorLine           none              lightgrey
+CursorColumn         none              cursorgrey
+CursorLine           none              cursorgrey
 CursorLineNr         black             verylightgrey
 DiffAdd              green             white             bold,reverse
 DiffChange           black             lightorange

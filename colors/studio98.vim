@@ -91,8 +91,8 @@ endif
 hi ColorColumn guifg=fg guibg=#f6f6f6 gui=NONE cterm=NONE
 hi Conceal guifg=#b3b3b3 guibg=NONE gui=NONE cterm=NONE
 hi Cursor guifg=#ffffff guibg=#000000 gui=NONE cterm=NONE
-hi CursorColumn guifg=NONE guibg=#dfdfdf gui=NONE cterm=NONE
-hi CursorLine guifg=NONE guibg=#dfdfdf gui=NONE cterm=NONE
+hi CursorColumn guifg=NONE guibg=#f0f0f0 gui=NONE cterm=NONE
+hi CursorLine guifg=NONE guibg=#f0f0f0 gui=NONE cterm=NONE
 hi CursorLineNr guifg=#000000 guibg=#f6f6f6 gui=NONE cterm=NONE
 hi DiffAdd guifg=#008000 guibg=#ffffff gui=bold,reverse cterm=bold,reverse
 hi DiffChange guifg=#000000 guibg=#fde7b8 gui=NONE cterm=NONE
@@ -164,8 +164,8 @@ if s:t_Co >= 256
   hi ColorColumn ctermfg=fg ctermbg=255 cterm=NONE
   hi Conceal ctermfg=249 ctermbg=NONE cterm=NONE
   hi Cursor ctermfg=231 ctermbg=16 cterm=NONE
-  hi CursorColumn ctermfg=NONE ctermbg=254 cterm=NONE
-  hi CursorLine ctermfg=NONE ctermbg=254 cterm=NONE
+  hi CursorColumn ctermfg=NONE ctermbg=255 cterm=NONE
+  hi CursorLine ctermfg=NONE ctermbg=255 cterm=NONE
   hi CursorLineNr ctermfg=16 ctermbg=255 cterm=NONE
   hi DiffAdd ctermfg=28 ctermbg=231 cterm=bold,reverse
   hi DiffChange ctermfg=16 ctermbg=223 cterm=NONE
