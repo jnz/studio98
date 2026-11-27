@@ -1,5 +1,7 @@
 # Studio98 (a Vim/Neovim/VS Code colorscheme)
 
+Install for VS Code from the Marketplace:
+
 [![VS Code Marketplace](https://vsmarketplacebadges.dev/version/jan-zwiener.studio98.svg?style=flat-square&color=000080&label=Studio98&logo=visual-studio-code)](https://marketplace.visualstudio.com/items?itemName=jan-zwiener.studio98)
 
 ![logo](img/logo3.png)
